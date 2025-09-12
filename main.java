@@ -43,23 +43,3 @@ public void displayDetail(){
 } 
 }
 
-class reslutCalculator extends Student{
-    public reslutCalculator(String name, String rollNo,int[] marks) {
-        super(name,rollNo,marks);
-   
-    }
-    public void calculate(float avg){
-      if(avg>=35){
-        System.out.println("RESULT: PASS");
-
-      } else {
-        System.out.println("RESULT: FAIL");
-      }
-    }
-    public void displayDetail(){
-    System.out.println("Student Information");
-    System.out.println("Name: "+name);
-    System.out.println("Roll Number: "+rollNo);
-} 
-
-}
